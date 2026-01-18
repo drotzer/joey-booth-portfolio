@@ -1,0 +1,6 @@
+device_id,school_id,location_name
+Kiosk 01-5000,springfield_elementary,Mr. Carr's Desk
+Kiosk 01-5001,springfield_elementary,Cafeteria Entrance
+Kiosk 01-5002,springfield_elementary,Library Quiet Zone
+Kiosk 01-5003,shelbyville_high,Gymnasium
+unsold_unit_99,joey_systems_hq,Lab Test Unit

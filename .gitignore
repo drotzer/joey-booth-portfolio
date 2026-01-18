@@ -1,0 +1,18 @@
+# --- OS JUNK ---
+.DS_Store
+Thumbs.db
+
+# --- FRONTEND (React) ---
+frontend/node_modules/
+frontend/build/
+frontend/aws-exports.js    <-- CRITICAL: Blocks your API Keys
+frontend/amplify/
+frontend/.env
+
+# --- INFRASTRUCTURE (Terraform) ---
+infrastructure/.terraform/
+infrastructure/*.tfstate
+infrastructure/*.tfstate.backup
+infrastructure/*.tfvars    <-- CRITICAL: Blocks secrets
+infrastructure/.terraform.lock.hcl
+infrastructure/*.zip
